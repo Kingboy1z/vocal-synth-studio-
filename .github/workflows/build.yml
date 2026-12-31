@@ -26,7 +26,7 @@ jobs:
 
       - name: Generate Android Wrapper & Build APK
         run: |
-          flutter create --platforms=android --org com.kingboy1z .
+          flutter create --project-name vocal_synth_studio --platforms=android --org com.kingboy1z .
           sed -i 's/<uses-permission android:name="android.permission.INTERNET"\/>//g' android/app/src/main/AndroidManifest.xml
           sed -i 's/<application/<uses-permission android:name="android.permission.INTERNET"\/>\n    <application/' android/app/src/main/AndroidManifest.xml
           flutter pub get

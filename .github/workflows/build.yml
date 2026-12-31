@@ -30,7 +30,7 @@ jobs:
           sed -i 's/<uses-permission android:name="android.permission.INTERNET"\/>//g' android/app/src/main/AndroidManifest.xml
           sed -i 's/<application/<uses-permission android:name="android.permission.INTERNET"\/>\n    <application/' android/app/src/main/AndroidManifest.xml
           flutter pub get
-          flutter build apk --release --target-platform android-arm64
+          flutter build apk --release
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
